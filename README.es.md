@@ -8,8 +8,8 @@ al ecosistema ARCKHÉ (Magnific MCP como objetivo principal; Higgsfield y fal.ai
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
-App en línea (modo Template): https://linnoff88-dev.github.io/arckhe-/app/public/
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-ugc-seedance25/guia/es/**
+App en línea (modo Template): https://linnoff88-dev.github.io/arckhe-ugc-seedance25/arckhe-/app/public/
 
 Dos entregables que comparten el mismo contenido:
 
