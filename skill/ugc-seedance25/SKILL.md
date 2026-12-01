@@ -57,7 +57,7 @@ Escreva as 5 falas primeiro (ver `ptbr.md`), conte as palavras (70–80), depois
 
 ## 3 · Entregar o brief (sempre)
 
-Salvar em `~/projetos/output/ugc-seedance25/<slug-marca-produto>/brief.md` com:
+Salvar em `~/projetos/output/arckhe-ugc-seedance25/<slug-marca-produto>/brief.md` com:
 cabeçalho (formato, alvo, idioma, contagem de palavras) · STEP 1 · STEP 2 · STEP 3 · as 5 falas
 em lista · 2–3 hooks alternativos pra variantes · checklist de QA (7 regras) · bloco de parâmetros
 do alvo (copiar de `magnific.md`). Mostrar o caminho e o STEP 3 na resposta.

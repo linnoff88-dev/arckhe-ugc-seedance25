@@ -14,11 +14,11 @@ App en línea (modo Template): https://linnoff88-dev.github.io/arckhe-/app/publi
 Dos entregables que comparten el mismo contenido:
 
 ```
-ugc-seedance25/
+arckhe-ugc-seedance25/
 ├── index.html                redirige a la app (GitHub Pages)
 ├── PLANO.md                  diseño de la solución, mapeo para Magnific, riesgos
 ├── docs/                     pack original: PDF, transcripción del video (.md), texto extraído (.txt)
-├── skill/ugc-seedance25/     skill Claude Code  →  symlink en ~/.claude/skills/ugc-seedance25
+├── skill/arckhe-ugc-seedance25/     skill Claude Code  →  symlink en ~/.claude/skills/ugc-seedance25
 │   ├── SKILL.md              brief → 3 prompts → brief.md → (opcional) Magnific con gate de costo → QA
 │   └── references/           regras.md · formatos.md · ptbr.md · magnific.md
 └── app/                      generador de brief (web) — estándar seedance2/app
@@ -41,7 +41,7 @@ ugc-seedance25/
 
 Instalada mediante symlink. Activadores: "anúncio ugc", "ugc ad", "seedance ugc", o `/ugc-seedance25`.
 
-- Siempre genera `~/projetos/output/ugc-seedance25/<slug>/brief.md` con los 3 prompts.
+- Siempre genera `~/projetos/output/arckhe-ugc-seedance25/<slug>/brief.md` con los 3 prompts.
 - Solo ejecuta en Magnific si lo pides: `simulate_cost` → producto → creador → borrador 720p →
   QA en fotogramas (contact sheet, verificación del espejo) → final 1080p.
 - Frases en PT-BR de forma predeterminada; alternativa de voz vía ARCKHÉvox → referencia de audio.

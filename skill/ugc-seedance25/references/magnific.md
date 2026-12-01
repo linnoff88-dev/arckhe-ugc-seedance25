@@ -33,7 +33,7 @@ verificada na Magnific**; tratar como precauçêo, nêo como fato.
 1. `simulate_cost` → tabela: produto · creator · vídeo 720p · vídeo 1080p · total.
 2. Gerar STEP 1 e STEP 2. `creations_wait`. Mostrar as duas ao usuário. Refazer se: rótulo
    ilegível/errado; creator com pele de cera; cômodo/roupa/luz nêo batem com o STEP 3.
-3. **Rascunho 720p** do STEP 3. Baixar pra `~/projetos/output/ugc-seedance25/<slug>/draft-720p.mp4`.
+3. **Rascunho 720p** do STEP 3. Baixar pra `~/projetos/output/arckhe-ugc-seedance25/<slug>/draft-720p.mp4`.
 4. QA em frames (abaixo). Reprovou → ajustar prompt, repetir o rascunho. Aprovou → pedir ok.
 5. **Final 1080p** → `final-1080p.mp4` na mesma pasta. Registrar no `brief.md` os identificadores
    das criações (produto e creator servem pra série de variantes).

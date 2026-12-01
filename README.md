@@ -1,8 +1,8 @@
 ï»¿# ARCKHÉ êÂ· UGC Seedance 2.5
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -20,11 +20,11 @@ App online (modo Template): https://linnoff88-dev.github.io/arckhe-/app/public/
 Duas entregas que compartilham o mesmo conteêÂºdo:
 
 ```
-ugc-seedance25/
+arckhe-ugc-seedance25/
 ê¢âÅê¢ââ¬ê¢ââ¬ index.html                redireciona pro app (GitHub Pages)
 ê¢âÅê¢ââ¬ê¢ââ¬ PLANO.md                  desenho da soluêÂ§êÂ£o, mapeamento pro Magnific, riscos
 ê¢âÅê¢ââ¬ê¢ââ¬ docs/                     pack original: PDF, transcriêÂ§êÂ£o do vêÂ­deo (.md), texto extraêÂ­do (.txt)
-ê¢âÅê¢ââ¬ê¢ââ¬ skill/ugc-seedance25/     skill Claude Code  ê¢â â  symlink em ~/.claude/skills/ugc-seedance25
+ê¢âÅê¢ââ¬ê¢ââ¬ skill/arckhe-ugc-seedance25/     skill Claude Code  ê¢â â  symlink em ~/.claude/skills/ugc-seedance25
 ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ SKILL.md              brief ê¢â â 3 prompts ê¢â â brief.md ê¢â â (opcional) Magnific com gate de custo ê¢â â QA
 ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ references/           regras.md êÂ· formatos.md êÂ· ptbr.md êÂ· magnific.md
 ê¢ââê¢ââ¬ê¢ââ¬ app/                      gerador de brief (web) ê¢â¬â padrêÂ£o seedance2/app
@@ -47,7 +47,7 @@ ugc-seedance25/
 
 Instalada por symlink. Gatilhos: "anêÂºncio ugc", "ugc ad", "seedance ugc", ou `/ugc-seedance25`.
 
-- Sempre gera `~/projetos/output/ugc-seedance25/<slug>/brief.md` com os 3 prompts.
+- Sempre gera `~/projetos/output/arckhe-ugc-seedance25/<slug>/brief.md` com os 3 prompts.
 - SêÂ³ executa na Magnific se vocêÂª pedir: `simulate_cost` ê¢â â produto ê¢â â creator ê¢â â rascunho 720p ê¢â â
   QA em frames (contact sheet, checagem de espelho) ê¢â â final 1080p.
 - Falas em PT-BR por padrêÂ£o; fallback de voz via ARCKHÉvox ê¢â â referêÂªncia de êÂ¡udio.
@@ -87,6 +87,6 @@ Deploy serverless (opcional, pra modo IA pêÂºblico): commit + push; no Verc
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

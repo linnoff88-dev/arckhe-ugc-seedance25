@@ -62,11 +62,11 @@ derivável disso. Regra: `simulate_cost` obrigatório antes de qualquer geraçê
 Um repo, duas entregas que compartilham o mesmo conteúdo (formatos, regras, blocos fixos):
 
 ```
-ugc-seedance25/
+arckhe-ugc-seedance25/
 ├── PLANO.md                     este arquivo
 ├── README.md
 ├── docs/                        pack original (pdf, md, txt)
-├── skill/ugc-seedance25/        skill Claude Code (symlink em ~/.claude/skills/)
+├── skill/arckhe-ugc-seedance25/        skill Claude Code (symlink em ~/.claude/skills/)
 │   ├── SKILL.md                 fluxo: brief → 3 prompts → (opcional) execuçêo Magnific → QA
 │   └── references/
 │       ├── formatos.md          os 9 formatos condensados (beats + "make it yours")
@@ -86,7 +86,7 @@ ugc-seedance25/
 - **Entrada**: produto (foto ou descriçêo), o que é em uma linha, quem compra, formato (01–09 ou
   "escolhe pra mim"), creator (ou "escolhe"), idioma das falas (PT-BR default), alvo (Magnific
   default).
-- **Saída sempre**: `~/projetos/output/ugc-seedance25/<slug>/brief.md` com os 3 prompts prontos
+- **Saída sempre**: `~/projetos/output/arckhe-ugc-seedance25/<slug>/brief.md` com os 3 prompts prontos
   e o bloco de parâmetros do alvo.
 - **Execuçêo (só se o usuário pedir)**: `simulate_cost` → mostra o custo → produto → creator →
   rascunho 720p → aprovaçêo → final 1080p. Download pra mesma pasta.
