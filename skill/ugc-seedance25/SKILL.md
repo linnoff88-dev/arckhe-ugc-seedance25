@@ -95,6 +95,6 @@ Reprovou → ajustar o prompt (nêo o modelo) e voltar ao rascunho 720p.
 
 - Nêo gerar nada sem `simulate_cost` e sem o usuário ter pedido execuçêo.
 - Nêo escrever "she talks about the product" sem aspas: vira resmungo.
-- Nêo deixar o prompt ficar cARCKHÉtográfico (bokeh, grade, slow-mo). Amador é a estética.
+- Nêo deixar o prompt ficar cinematográfico (bokeh, grade, slow-mo). Amador é a estética.
 - Nêo passar de 80 palavras faladas. Nêo usar hard sell, cupom, "link na bio".
 - Nêo usar a foto crua do usuário como referência no vídeo; sempre o produto re-fotografado.

@@ -16,8 +16,8 @@ export const WORDS_MIN = 70;
 export const WORDS_MAX = 80;
 
 export const REALISM = {
-  face: "Realism: pore-level natural skin texture, {light}, authentic amateur framing, no beauty filter, no cARCKHÉtic grade, no on-screen text.",
-  pov: "Realism: real hand and skin detail, {light}, authentic amateur POV framing, no cARCKHÉtic grade, no on-screen text.",
+  face: "Realism: pore-level natural skin texture, {light}, authentic amateur framing, no beauty filter, no cinematic grade, no on-screen text.",
+  pov: "Realism: real hand and skin detail, {light}, authentic amateur POV framing, no cinematic grade, no on-screen text.",
 };
 
 export const AUDIO = {
@@ -301,7 +301,7 @@ export const FORMATS = [
 
 export const RULES = [
   { n: 1, title: "Produto em quadro nos 3 primeiros segundos", body: "Roteirize o produto subindo pro quadro durante a fala do hook, nunca depois." },
-  { n: 2, title: "Escreva o bloco de realismo ou vira AI-slop", body: "Sem 'pore-level skin texture, flat daylight, amateur framing, no beauty filter, no cARCKHÉtic grade' você ganha pele de cera e bokeh laranja-azul. Amador é a estética." },
+  { n: 2, title: "Escreva o bloco de realismo ou vira AI-slop", body: "Sem 'pore-level skin texture, flat daylight, amateur framing, no beauty filter, no cinematic grade' você ganha pele de cera e bokeh laranja-azul. Amador é a estética." },
   { n: 3, title: "Toda fala entre aspas, com timestamp", body: "'Ela fala do produto' sem aspas gera resmungo. 70–80 palavras é o teto pra 30 s." },
   { n: 4, title: "Proíba os sons que nêo quer", body: "Termine o bloco de áudio com a lista curta: no music, no water droplets, no bubbles, no synthesized blips. Lista curta; prompt longo demais começa a falhar." },
   { n: 5, title: "Espere a loteria do espelho", body: "Alguns takes saem espelhados como câmera frontal real. É consistente no clipe: um hflip no ffmpeg corrige tudo. Cheque o rótulo antes de entregar." },
