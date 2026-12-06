@@ -9,7 +9,7 @@ for the ARCKHÉ ecosystem (Magnific MCP as the primary target; Higgsfield and fa
 ## 📖 User Guide
 
 Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-ugc-seedance25/guia/en/**
-Online app (Template mode): https://linnoff88-dev.github.io/arckhe-ugc-seedance25/arckhe-/app/public/
+Online app (Template mode): https://linnoff88-dev.github.io/arckhe-ugc-seedance25/app/public/
 
 Two deliverables that share the same content:
 

@@ -1,4 +1,4 @@
-[![arckhe-ugc-seedance25 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ugc-seedance25/)
+[![arckhe-ugc-seedance25 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ugc-seedance25/guia/)
 
 # ARCKHÉ AI · UGC Seedance 2.5
 
